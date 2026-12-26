@@ -1,0 +1,9 @@
+[
+  {"appliance_id": "W1", "type": "washer", "name": "Washer 1", "capacity_kg": 8.0, "location": "Block A Laundry Room", "status": "Available",         "current_reservation_id": null,    "spin_speed_rpm": 1200},
+  {"appliance_id": "W2", "type": "washer", "name": "Washer 2", "capacity_kg": 8.0, "location": "Block A Laundry Room", "status": "Available",         "current_reservation_id": null,    "spin_speed_rpm": 1200},
+  {"appliance_id": "W3", "type": "washer", "name": "Washer 3", "capacity_kg": 9.0, "location": "Block A Laundry Room", "status": "In Use",            "current_reservation_id": "R0008", "spin_speed_rpm": 1400},
+  {"appliance_id": "W4", "type": "washer", "name": "Washer 4", "capacity_kg": 8.0, "location": "Block A Laundry Room", "status": "Under Maintenance", "current_reservation_id": null,    "spin_speed_rpm": 1000},
+  {"appliance_id": "D1", "type": "dryer",  "name": "Dryer 1",  "capacity_kg": 7.0, "location": "Block A Laundry Room", "status": "Available",         "current_reservation_id": null,    "sensor_dry": true},
+  {"appliance_id": "D2", "type": "dryer",  "name": "Dryer 2",  "capacity_kg": 7.0, "location": "Block A Laundry Room", "status": "Available",         "current_reservation_id": null,    "sensor_dry": true},
+  {"appliance_id": "D3", "type": "dryer",  "name": "Dryer 3",  "capacity_kg": 8.0, "location": "Block A Laundry Room", "status": "Available",         "current_reservation_id": null,    "sensor_dry": false}
+]

@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#2563eb"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#eef2f7"
+textColor = "#0f172a"
+
+[client]
+# Hide the developer toolbar ("Deploy" button) during the presentation.
+toolbarMode = "minimal"
+
+[browser]
+# Do not send usage statistics to Streamlit.
+gatherUsageStats = false

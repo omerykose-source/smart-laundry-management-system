@@ -1,0 +1,10 @@
+reservation_id,student_id,appliance_id,appliance_type,program,start_time,duration_minutes,status,source,created_at,actual_start,actual_end,cancelled_at,cancel_reason
+R0001,S008,W1,washer,Cotton,2026-12-07 08:00,60,Completed,manual,2026-12-06 20:00,2026-12-07 08:02,2026-12-07 09:02,,
+R0002,S008,D1,dryer,Normal Heat,2026-12-07 09:15,50,Completed,manual,2026-12-06 20:05,2026-12-07 09:15,2026-12-07 10:05,,
+R0003,S003,W2,washer,Synthetics,2026-12-07 19:00,45,Completed,manual,2026-12-07 12:30,2026-12-07 19:03,2026-12-07 19:48,,
+R0004,S008,W1,washer,Quick Wash,2026-12-08 07:30,30,Completed,manual,2026-12-07 22:00,2026-12-08 07:31,2026-12-08 08:01,,
+R0005,S005,W3,washer,Cotton,2026-12-08 20:00,60,Completed,manual,2026-12-08 14:10,2026-12-08 20:05,2026-12-08 21:05,,
+R0006,S005,D2,dryer,Normal Heat,2026-12-08 21:15,50,Completed,manual,2026-12-08 14:12,2026-12-08 21:16,2026-12-08 22:06,,
+R0007,S008,W2,washer,Eco,2026-12-09 07:00,75,Completed,manual,2026-12-08 23:00,2026-12-09 07:00,2026-12-09 08:15,,
+R0008,S007,W3,washer,Cotton,2026-12-09 17:20,60,Active,manual,2026-12-09 12:00,2026-12-09 17:22,,,
+R0009,S004,W2,washer,Delicate,2026-12-09 19:00,40,Scheduled,manual,2026-12-09 15:45,,,,

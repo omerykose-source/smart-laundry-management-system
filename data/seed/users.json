@@ -1,0 +1,11 @@
+[
+  {"user_id": "S001", "role": "Student", "name": "Ayşe Demir",    "email": "ayse.demir@dorm.example.edu",    "room_number": "101"},
+  {"user_id": "S002", "role": "Student", "name": "Mehmet Kaya",   "email": "mehmet.kaya@dorm.example.edu",   "room_number": "104"},
+  {"user_id": "S003", "role": "Student", "name": "Elif Şahin",    "email": "elif.sahin@dorm.example.edu",    "room_number": "112"},
+  {"user_id": "S004", "role": "Student", "name": "Can Öztürk",    "email": "can.ozturk@dorm.example.edu",    "room_number": "203"},
+  {"user_id": "S005", "role": "Student", "name": "Zeynep Arslan", "email": "zeynep.arslan@dorm.example.edu", "room_number": "207"},
+  {"user_id": "S006", "role": "Student", "name": "Emre Yıldız",   "email": "emre.yildiz@dorm.example.edu",   "room_number": "215"},
+  {"user_id": "S007", "role": "Student", "name": "Deniz Aydın",   "email": "deniz.aydin@dorm.example.edu",   "room_number": "302"},
+  {"user_id": "S008", "role": "Student", "name": "Selin Koç",     "email": "selin.koc@dorm.example.edu",     "room_number": "310"},
+  {"user_id": "A001", "role": "Admin",   "name": "Hakan Polat",   "email": "hakan.polat@dorm.example.edu",   "office": "Block A Dormitory Office"}
+]

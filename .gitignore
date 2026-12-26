@@ -1,0 +1,49 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials*.json
+token*.json
+
+# Live application state (recreated from data/seed/ on first launch)
+/data/*
+!/data/seed/
+*.tmp
+
+# Course presentation: speaker notes and personal document metadata
+/presentation/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Logs
+*.log
+
+# Editors and local tools
+.vscode/
+.idea/
+.claude/
+
+# Operating system and Office lock files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

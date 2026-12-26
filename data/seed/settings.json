@@ -1,0 +1,11 @@
+{
+  "weekly_limits": {
+    "washer": 3,
+    "dryer": 3
+  },
+  "max_upcoming_per_type": 1,
+  "no_show_grace_minutes": 10,
+  "reserved_lead_minutes": 15,
+  "booking_horizon_days": 7,
+  "simulation_start": "2026-12-09 18:00"
+}
